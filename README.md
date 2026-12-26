@@ -51,6 +51,14 @@ Provides a detailed patient-level view with interactive filters for age groups, 
 
 📂 How to Use
 
-Download the .pbix file from this repository and open it using Power BI Desktop to explore the interactive dashboards, apply filters, analyze patient details and gain insights into hospital operations.
+📂 Project Files & Dashboard Preview
 
-Project Focus: Healthcare Analytics | Hospital Operations | Patient Insights | KPI Monitoring | Data Visualization
+This repository contains screenshots of the three Power BI dashboard pages, showcasing the visualizations, KPI's, patient analysis and interactive filtering capabilities of the project.
+
+Hospital Dashboard: Overview of hospital operations and key performance indicators.
+
+Patient Summary: Analysis of patient demographics, admissions, length of stay and feedback.
+
+Patient Details: Detailed patient-level records with multiple filtering options.
+
+Note: Screenshots are provided for project demonstration and portfolio purposes. The original interactive Power BI (.pbix) file is not included in this repository.
